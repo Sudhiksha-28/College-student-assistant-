@@ -1,0 +1,31 @@
+EXPLORATORY DATA ANALYSIS (EDA)
+
+Exploratory Data Analysis (EDA) is the process of examining and summarizing a dataset before building a model. The goals of EDA are to understand the data, find patterns, detect errors, identify missing values and outliers, and form questions for further analysis.
+
+DATA QUALITY
+
+Data quality describes how suitable data is for its intended use. Common issues include missing values, duplicate records, incorrect data types, inconsistent formats, invalid values and outliers. Initial inspection in Pandas can use head(), info(), shape and describe().
+
+UNIVARIATE, BIVARIATE AND MULTIVARIATE ANALYSIS
+
+Univariate analysis studies one variable at a time. Bivariate analysis studies the relationship between two variables. Multivariate analysis studies three or more variables together. Histograms can help inspect one numeric variable, scatter plots can show relationships between two numeric variables, and pair plots can compare several variables.
+
+HYPOTHESIS TESTING
+
+Hypothesis testing is a statistical method used to make a decision about a population using sample data. The null hypothesis (H0) usually represents no effect or no difference. The alternative hypothesis (H1) represents an effect or difference. A p-value measures how unusual the observed result would be if the null hypothesis were true. A small p-value, often below 0.05, is commonly used as evidence against the null hypothesis.
+
+A ONE-SAMPLE T-TEST
+
+A one-sample t-test checks whether the mean of one sample differs from a specified population value. Steps include stating H0 and H1, choosing a significance level, calculating the t-statistic and p-value, and making a decision. An independent t-test compares the means of two independent groups.
+
+OVERFITTING AND UNDERFITTING
+
+Overfitting occurs when a model learns training data too closely, including noise, and performs poorly on new data. Underfitting occurs when a model is too simple to learn the important patterns. Overfitting can be reduced using more data, regularization, cross-validation, pruning or simpler models. Underfitting can be reduced by using a more suitable model or adding useful features.
+
+MACHINE LEARNING PIPELINES
+
+A machine learning pipeline organizes steps such as preprocessing, feature transformation and model training into a repeatable workflow. Pipelines help reduce data leakage, keep training and prediction steps consistent, and make experiments easier to reproduce.
+
+MODEL EVALUATION
+
+Classification metrics include accuracy, precision, recall and F1-score. Regression metrics include mean absolute error (MAE), mean squared error (MSE) and root mean squared error (RMSE). The choice of metric depends on the problem and the cost of different errors.
